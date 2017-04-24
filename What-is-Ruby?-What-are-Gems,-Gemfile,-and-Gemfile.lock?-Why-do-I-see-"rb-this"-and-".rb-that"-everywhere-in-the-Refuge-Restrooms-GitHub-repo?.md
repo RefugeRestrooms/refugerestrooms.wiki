@@ -31,6 +31,6 @@ There is a program called Bundler*, which installs every requirement from Gemfil
 
 Assuming we are running our server under Vagrant:
 
-Vagrant up sets up our base machine (a virtual machine running Ubuntu 14.04), and runs a script named [setup_vagrant.sh](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/setup/setup_vagrant.sh). [Line #82 of the setup script](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/setup/setup_vagrant.sh#L82) instructs Bundler to install the Gems listed in Gemfile.
+`Vagrant up` sets up our base machine (a virtual machine running Ubuntu 14.04), and runs a script named [`setup_vagrant.sh`](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/setup/setup_vagrant.sh). [Line #82](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/setup/setup_vagrant.sh#L82) of the script instructs Bundler to install the Gems listed in Gemfile.
 
-* fun fact: Bundler itself is installed as a Gem. [`gem install bundle`](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/setup/setup_vagrant.sh#L79) at line #79 of the aforementioned `setup_vagrant.sh`.
+\* fun fact: Bundler itself is installed as a Gem. [`gem install bundle`](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/setup/setup_vagrant.sh#L79) at line #79 of the aforementioned `setup_vagrant.sh`.
