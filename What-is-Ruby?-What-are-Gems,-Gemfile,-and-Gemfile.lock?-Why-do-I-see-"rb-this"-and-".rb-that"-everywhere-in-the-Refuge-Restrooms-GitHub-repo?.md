@@ -27,7 +27,7 @@ The `Gemfile` specifies what our basic requirements are in order to run the Refu
 
 The `Gemfile.lock` file additionally lists what Gems _actually installed_ last time the Gemfile dependencies were asked to be installed. Usually `Gemfile.lock` is much longer than `Gemfile`, because the Gems listed in `Gemfile` are ones our developers have asked for explicitly, whereas those Gems may ask for other Gems that they depend on, which are then automatically installed in order to "satisfy" the dependencies.
 
-There is a program called Bundler*, which installs every requirement from Gemfile.
+There is a program called [Bundler](https://bundler.io/)*, which installs every requirement from Gemfile.
 
 Assuming we are running our server under Vagrant:
 
