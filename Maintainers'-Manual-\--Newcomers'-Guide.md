@@ -13,7 +13,7 @@ You might also be here to read our technical documentation.
 
 ### Documentation
 
-We should have pages shortly that go over our core technologies. Watch this space!
+See our Pages list on the right-hand side of this page, for all of our technical documentation.
 
 * Ready to submit a change, but you want to be sure it works first? See [Contributing.md](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/CONTRIBUTING.md) to learn how.
 
