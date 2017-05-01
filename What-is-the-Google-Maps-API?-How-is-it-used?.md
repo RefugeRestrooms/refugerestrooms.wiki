@@ -43,6 +43,8 @@ We are looking into using OpenStreetMaps, which is an open-source, free software
 
 - Google Maps helps autocomplete our users' typing, in the search box. This makes it easier and more intuitive to type a real location that will have good results.
 
+###### (Try debugging these examples in the browser! Open the developer tools by pressing the `F12`key on your keyboard.)
+
 ## What does the code look like?
 
 The Maps API is used from JavaScript code, which runs in our users' browsers.
