@@ -59,3 +59,7 @@ Parts of the Maps API that we use:
 - https://developers.google.com/maps/documentation/javascript/geocoding (Landing page for the Geocoding feature)
 - https://developers.google.com/maps/documentation/javascript/places ("Places" library. Info about businesses and landmarks.)
     - https://developers.google.com/maps/documentation/javascript/places-autocomplete (autocomplete feature, makes suggestions when users type in the search bar.)
+
+## Caveats
+
+Google Maps API requires an API Key. This can be the one we use to develop (find it in one of our files), or you can generate your own key here: https://developers.google.com/maps/documentation/javascript/get-api-key
