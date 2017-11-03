@@ -5,7 +5,7 @@ Not necessarily.
 
 Ruby has a thriving community of programmers, some hobbyists, others seasoned professional developers, and they have cumulatively release hundreds, if not thousands of open-source projects written in Ruby.
 
-If you want to make an app, or run a web server using ruby, there's a good chance that someone has done the heavy lifting for you already. Perhaps the most famous Ruby project of them all is Ruby on Rails ('Rails' for short), which is a web server program that RefugeRestrooms.org is using right now to serve web pages.
+If you want to make an app, or run a web server using ruby, there's a good chance that someone has done the heavy lifting for you already. Perhaps the most famous Ruby project of them all is Ruby on Rails ('Rails' for short), which is a web app framework that Refuge Restrooms uses to develop its web pages.
 
 ## How do I get ruby software? How do I benefit from Ruby's "thriving community"?
 
@@ -23,7 +23,7 @@ These are source code, written in the Ruby language. To learn more about how to 
 
 ## What's the deal with Gemfile, and Gemfile.lock
 
-The `Gemfile` specifies what our basic requirements are in order to run the Refuge Restrooms server.
+The `Gemfile` specifies what our basic requirements are in order to run the Refuge Restrooms web app.
 
 The `Gemfile.lock` file additionally lists what Gems _actually installed_ last time the Gemfile dependencies were asked to be installed. Usually `Gemfile.lock` is much longer than `Gemfile`, because the Gems listed in `Gemfile` are ones our developers have asked for explicitly, whereas those Gems may ask for other Gems that they depend on, which are then automatically installed in order to "satisfy" the dependencies.
 
