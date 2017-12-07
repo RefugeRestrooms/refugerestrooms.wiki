@@ -25,8 +25,17 @@ Lastly, you might be here looking for our collection of tips and tricks.
 
 [Editor's note: consider moving all of these to a "Git" page.]
 
-1. The [Official Git Documentation](https://git-scm.com/) lives at git-scm.com (This is the definitive guide. Anything here is guaranteed to be accurate. Tends to be verbose and detailed, so if that's your style, git-scm.com may just about cover all your needs.)
-2. If there's something really unclear, and the official documentation is too dense, try [Think Like \(a) Git](http://think-like-a-git.net/). (This is a straight-forward, teach-by-example, humanistic guide to the often perplexing world of git commands. I recommend this as a "good cop" to git-scm's "bad cop".)
-3. GitHub is just a website, if you think about it. It exists separately from Git, the command-line software. Get more familiar with Github.com here: https://help.github.com/ (Any question you may have about GitHub, the website, is probably answered right here.) 
+#### Git Basics
+
+1. To set up Git for the first time on a new computer, first [download Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git#_installing_on_linux), and then [configure it](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup#_your_identity).
+     - In a pinch, most if not all code edits can be [made on GitHub](https://help.github.com/articles/managing-files-on-github/) without installing anything! 
+     - If you don't like the command-line, and working on github.com is too tricky, try a [GUI](https://git-scm.com/book/en/v2/Appendix-A%3A-Git-in-Other-Environments-Graphical-Interfaces#_code_gitk_code_and_code_git_gui_code) [Git Program](https://git-scm.com/downloads/guis). 
+2. Here is a "cheatsheet" of the most common commands: https://services.github.com/on-demand/resources/cheatsheets/ ([English](https://services.github.com/on-demand/downloads/github-git-cheat-sheet/))
+
+#### Further Learning about Git
+3. The [Official Git Documentation](https://git-scm.com/) lives at git-scm.com (This is the definitive guide. Anything here is guaranteed to be accurate. Tends to be verbose and detailed, so if that's your style, git-scm.com may just about cover all your needs.) 
+     - ["Pro Git"](https://git-scm.com/book/) (readable online) is a book by Scott Chacon and Ben Straub. It makes up part of git-scm.com, and it is particularly helpful.
+4. If there's something really unclear, and the official documentation is too dense, try [Think Like \(a) Git](http://think-like-a-git.net/). (This is a straight-forward, teach-by-example, humanistic guide to the often perplexing world of git commands. I recommend this as a "good cop" to git-scm's "bad cop".)
+5. GitHub is just a website, if you think about it. It exists separately from Git, the command-line software. Get more familiar with Github.com here: https://help.github.com/ (Any question you may have about GitHub, the website, is probably answered right here.) 
 https://github.com/blog (What does GitHub have to say about GitHub? Find out on the blog.)
-4. Last but not least: Your search engine. (We can't list every resource. If you're ever not sure what a technical phrase means, or what a certain git command does, the best answer may be on page 1 of your search results. Ever tried searching with [DuckDuckGo](https://www.DuckDuckGo.com)?)
+6. Last but not least: Your search engine. (We can't list every resource. If you're ever not sure what a technical phrase means, or what a certain git command does, the best answer may be on page 1 of your search results. Ever tried searching with [DuckDuckGo](https://www.DuckDuckGo.com)?)
