@@ -1,7 +1,7 @@
 Welcome to the refugerestrooms wiki!
 
 ## First time here?
-Great! Read the [Newcomer's Guide](Maintainers'-Manual-\--Newcomers'-Guide)
+Great! Read the [Newcomer's Guide](https://github.com/RefugeRestrooms/refugerestrooms/wiki/Maintainers'-Manual-%5C--Newcomers'-Guide)
 
 ## Helpful Links
 
