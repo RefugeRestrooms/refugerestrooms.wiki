@@ -9,6 +9,8 @@ Great! Read the [Newcomer's Guide](Maintainers'-Manual-\--Newcomers'-Guide)
 
 * [Contributor Skill Guide](Contributor-Skill-Guide) (Who can help you, if you're stuck.)
 
+* [How do we deploy?](https://github.com/RefugeRestrooms/refugerestrooms/wiki/How-do-we-deploy-this-thing%3F)
+
 * [Changelog](Changelog)
 
 ## Resources about the technologies we use
