@@ -1,3 +1,7 @@
+### Release 1.10.0
+
+[Changes](https://github.com/RefugeRestrooms/refugerestrooms/commit/b4f7cb7171827e730dfebe685405fb01c8e67c9b)
+
 ### Release 1.4.0
 Mike Wood (1):
       Merge pull request #186 from RefugeRestrooms/add-vagrant
