@@ -17,3 +17,19 @@ from [haml.info](http://haml.info/):
 Suggested reading: http://haml.info/tutorial.html (This is a very helpful tutorial.)
 
 For more context: https://en.wikipedia.org/wiki/Haml
+
+Full language documentation: http://haml.info/docs/yardoc/file.REFERENCE.html
+
+## HAML is designed to replace ERB (eRuby), and can handle embedded Ruby code!
+
+To quote [Wikipedia](https://en.wikipedia.org/wiki/ERuby):
+
+> eRuby (Embedded Ruby) is a templating system that embeds Ruby into a text document. It is often used to embed Ruby code in an HTML document . . . 
+
+HAML also embeds Ruby code, if you want, just like ERB does. In fact, our .haml files have a fair amount of embedded Ruby code. If it doesn't look even slightly like HTML, suffice it to say: It's probably Ruby.
+
+For more info on how Ruby code is used in HAML files, see this from the official documentation: http://haml.info/docs/yardoc/file.REFERENCE.html#ruby-evaluation
+
+### Where's the code?
+
+All our .HAML and .ERB files are located here: https://github.com/RefugeRestrooms/refugerestrooms/tree/develop/app/views
