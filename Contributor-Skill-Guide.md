@@ -2,11 +2,11 @@ This page is to help identify potential reviewers for your pull requests. Below 
 
 ## Teagan
 
-github username: tkwidmer
+GitHub Username: tkwidmer
 
 Specialties: Ruby, JavaScript
 
 ## Mikena
-github username: mi-wood
+GitHub Username: mi-wood
 
 Specialties: Ops/Development Environment, Community/Contribution Guidelines, Ruby
