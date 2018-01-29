@@ -5,3 +5,8 @@ This page is to help identify potential reviewers for your pull requests. Below 
 github username: tkwidmer
 
 Specialties: Ruby, JavaScript
+
+## Mikena
+github username: mi-wood
+
+Specialties: Ops/Development Environment, Community/Contribution Guidelines, Ruby
