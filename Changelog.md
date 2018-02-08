@@ -1,5 +1,14 @@
 For All Releases https://github.com/RefugeRestrooms/refugerestrooms/issues?utf8=%E2%9C%93&q=label%3ARelease+
 
+### Release 1.11.0
+[Changes #447](https://github.com/RefugeRestrooms/refugerestrooms/pull/447)
+
+- #427 Spanish translation @Intimaria
+- #331 piwik changes @mi-wood
+- #442 Move to puma
+- #435 Docker Setup
+
+
 ### Release 1.10.0
 
 [Changes #408](https://github.com/RefugeRestrooms/refugerestrooms/pull/408)
