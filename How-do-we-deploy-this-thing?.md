@@ -14,4 +14,4 @@ When making a release, you should do the following:
 9. Go back to [github releases](https://github.com/RefugeRestrooms/refugerestrooms/releases) and create a new release from master, with the new version number. Copy the body of the pull request into the Release Notes.
 10. Save the release. 
 
-Note: @mi-wood and @tkwidmer both have heroku privileges, and can do the deploys for you. 
+Note: @mi-wood and @tkwidmer both have heroku privileges, and can do the deploys for you. You can [hit us up on slack.](https://join.slack.com/t/refugelgbt/shared_invite/enQtMzExOTAyMTExMjM3LTk2ZDQzNGFmMzFlY2YyZGI1NTU1YzFhMGFlZTdlNzA2MDlkYTRjNWVkMTVkOTlhZjJmNGFkMzY3NjFhZjgyMzM)
