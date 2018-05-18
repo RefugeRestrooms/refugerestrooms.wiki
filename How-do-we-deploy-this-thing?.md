@@ -11,7 +11,7 @@ When making a release, you should do the following:
 6. Open the Pull Request.
 7. Once CI has passed, deploy to Heroku Staging.
 8. Once verified, merge the pull request and deploy master to Heroku.
-9. Go back to (github releases](https://github.com/RefugeRestrooms/refugerestrooms/releases) and create a new release from master, with the new version number. Copy the body of the pull request into the Release Notes.
+9. Go back to [github releases](https://github.com/RefugeRestrooms/refugerestrooms/releases) and create a new release from master, with the new version number. Copy the body of the pull request into the Release Notes.
 10. Save the release. 
 
 Note: @mi-wood and @tkwidmer both have heroku privileges, and can do the deploys for you. 
