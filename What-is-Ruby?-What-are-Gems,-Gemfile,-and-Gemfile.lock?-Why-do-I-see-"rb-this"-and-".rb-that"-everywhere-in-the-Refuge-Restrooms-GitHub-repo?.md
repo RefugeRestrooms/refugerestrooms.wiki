@@ -19,7 +19,9 @@ To see a list of Gems Refuge Restrooms uses, see [`Gemfile`](https://github.com/
 
 ## What are [filename].rb files?
 
-These are source code, written in the Ruby language. To learn more about how to read and write Ruby, see https://www.ruby-lang.org/en/about/
+These are source code, written in the Ruby language. To learn more about how to read and write Ruby, see:
+
+https://www.ruby-lang.org/en/documentation/ or https://ruby.github.io/TryRuby/
 
 ## What's the deal with Gemfile, and Gemfile.lock
 
@@ -35,4 +37,8 @@ Assuming we are running our server under Vagrant:
 
 \* fun fact: Bundler itself is installed as a Gem. [`gem install bundle`](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/setup/setup_vagrant.sh#L79) at line #79 of the aforementioned `setup_vagrant.sh`.
 
+## Further Reading
+
 For advanced understanding of the Gemfile, in order to read it and edit it, see the manual for Gemfiles: https://bundler.io/man/gemfile.5.html
+
+_(Or alternatively, this nicer, easier-to-read explanation in article form: https://tosbourn.com/what-is-the-gemfile/)_
