@@ -9,7 +9,7 @@ Great! Read the [Newcomer's Guide](https://github.com/RefugeRestrooms/refugerest
 
 ## Helpful Links
 
-* [Installation guide](https://github.com/RefugeRestrooms/refugerestrooms/wiki/Setting-up-the-Dev-Enviroment-for-Contributing-to-Refuge-Restrooms)
+* [Installation guide](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/CONTRIBUTING.md)
 
 * [Contributor Skill Guide](Contributor-Skill-Guide) (Who can help you, if you're stuck.)
 
