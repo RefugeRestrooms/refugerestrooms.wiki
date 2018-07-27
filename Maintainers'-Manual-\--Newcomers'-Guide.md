@@ -27,7 +27,7 @@ Lastly, you might be here looking for our collection of tips and tricks.
 
 #### Git Basics
 
-1. To set up Git for the first time on a new computer, first [download Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git#_installing_on_linux), and then [configure it](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup#_your_identity).
+1. To set up Git for the first time on a new computer, first [download Git](https://git-scm.com/download), and then [configure it](https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup#_your_identity).
      - In a pinch, most if not all code edits can be [made on GitHub](https://help.github.com/articles/managing-files-on-github/) without installing anything! 
      - If you don't like the command-line, and working on github.com is too tricky, try a [GUI](https://git-scm.com/book/en/v2/Appendix-A%3A-Git-in-Other-Environments-Graphical-Interfaces#_code_gitk_code_and_code_git_gui_code) [Git Program](https://git-scm.com/downloads/guis). 
 2. Here is a "cheatsheet" of the most common commands: https://services.github.com/on-demand/resources/cheatsheets/ ([English](https://services.github.com/on-demand/downloads/github-git-cheat-sheet/))
