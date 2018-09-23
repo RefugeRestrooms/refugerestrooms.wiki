@@ -32,8 +32,13 @@ Reading the tests requires some understanding of how programming languages deter
 
 Example test: 
 
-![rating_percentage](https://cloud.githubusercontent.com/assets/20157115/25460504/c86f367c-2ab1-11e7-9ac5-69813058a94d.png)
-
+```ruby
+  describe '#rating_percentage' do
+    context 'it returns the rating percentage' do
+      it 'should return 0 when there are no votes' do
+        expect(restroom.rating_percentage).to eq 0
+      end
+```
 ## Show me the files!
 
 Alright, here you go: https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/spec/
