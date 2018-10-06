@@ -14,7 +14,7 @@ https://help.github.com/articles/fork-a-repo/
 ### 2a Install `docker-compose`
 https://docs.docker.com/compose/install/#install-compose
 
-(Make sure to follow at least Steps 1 and 2 at that page. Step 1 downloads `docker-compose`. Step 2 makes it executable. Step 3 adds handy `bash` or `zsh` completion.)
+(Navigate to the Linux tab on this page. Make sure to follow at least Steps 1 and 2 under the Linux tab. Step 1 downloads `docker-compose`. Step 2 makes it executable. Step 3 adds handy `bash` or `zsh` completion.)
 
 ### 3 Build the Docker Container
 Build the container from any [terminal](https://github.com/RefugeRestrooms/refugerestrooms/wiki/What-is-a-Terminal-(or-%22Terminal-Emulator%22)%3F-How-do-I-run-text-based-commands-on-my-computer%3F) program with:
