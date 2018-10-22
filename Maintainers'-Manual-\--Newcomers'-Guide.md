@@ -38,4 +38,14 @@ Lastly, you might be here looking for our collection of tips and tricks.
 4. If there's something really unclear, and the official documentation is too dense, try [Think Like \(a) Git](http://think-like-a-git.net/). (This is a straight-forward, teach-by-example, humanistic guide to the often perplexing world of git commands. I recommend this as a "good cop" to git-scm's "bad cop".)
 5. GitHub is just a website, if you think about it. It exists separately from Git, the command-line software. Get more familiar with Github.com here: https://help.github.com/ (Any question you may have about GitHub, the website, is probably answered right here.) 
 https://github.com/blog (What does GitHub have to say about GitHub? Find out on the blog.)
-6. Last but not least: Your search engine. (We can't list every resource. If you're ever not sure what a technical phrase means, or what a certain git command does, the best answer may be on page 1 of your search results. Ever tried searching with [DuckDuckGo](https://www.DuckDuckGo.com)?)
+
+#### Deep-Dive Git Info
+- How does Git store and track data? (What is a commit, really?) And how does `git filter-branch` work?
+  - https://manishearth.github.io/blog/2017/03/05/understanding-git-filter-branch/#appendix-how-are-commits-actually-stored
+  - https://manishearth.github.io/blog/2017/03/05/understanding-git-filter-branch/
+- How does Git compress your data to keep it small/lightweight on your hard drive?
+  - https://codewords.recurse.com/issues/three/unpacking-git-packfiles
+
+#### Your Search Engine!
+
+Last but not least: Your search engine. (We can't list every resource. If you're ever not sure what a technical phrase means, or what a certain git command does, the best answer may be on page 1 of your search results. Ever tried searching with [DuckDuckGo](https://www.DuckDuckGo.com)?)
