@@ -36,3 +36,7 @@ Great! Read the [Newcomer's Guide](https://github.com/RefugeRestrooms/refugerest
 * [Google Maps API?](https://github.com/RefugeRestrooms/refugerestrooms/wiki/What-is-the-Google-Maps-API%3F-How-is-it-used%3F)
 
 * [What the heck is Vagrant? And why does it make setup so easy!?](https://github.com/RefugeRestrooms/refugerestrooms/wiki/What-is-Vagrant%3F)
+
+## Admin Guide
+
+* [Approving Restroom Edits]
