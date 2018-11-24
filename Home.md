@@ -39,4 +39,4 @@ Great! Read the [Newcomer's Guide](https://github.com/RefugeRestrooms/refugerest
 
 ## Admin Guide
 
-* [Approving Restroom Edits]
+* [Approving Restroom Edits](Approving-Restrooms-Edits) How to approve edits that users propose
