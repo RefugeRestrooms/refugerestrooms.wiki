@@ -48,6 +48,12 @@ For example, this is a translation for the key "hello", from English to Spanish:
 
 - `hello: "Hello!"` --> `hello: "¡Hola!"`
 
+## Official Documentation
+
+If you have deeper questions about how this translation system works, and want to read more about it, here is the official documentation:
+
+- https://guides.rubyonrails.org/i18n.html
+
 ## Any other questions?
 
 We are here to help if you have any questions. Please post an [Issue](https://github.com/RefugeRestrooms/refugerestrooms/issues/new) or [Pull Request](https://github.com/RefugeRestrooms/refugerestrooms/pulls) with the translation you are trying to make, and leave your questions in a comment there. Or you can ask on [Slack](https://github.com/RefugeRestrooms/refugerestrooms#slack), if you like.
