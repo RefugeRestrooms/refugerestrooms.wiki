@@ -48,6 +48,12 @@ For example, this is a translation for the key "hello", from English to Spanish:
 
 - `hello: "Hello!"` --> `hello: "¡Hola!"`
 
+## What's Next?
+
+Usually, when the translations for a given language are all submitted, we try to get in contact with a second native speaker of the given language, who can then review and make any suggestions or corrections. Once that review is done (and everybody agrees on the translations being correct) then we can accept/merge the translation.
+
+Then we would make a new release of our website when we get a chance, so that the new language is active on our real website.
+
 ## Official Documentation
 
 If you have deeper questions about how this translation system works, and want to read more about it, here is the official documentation:
