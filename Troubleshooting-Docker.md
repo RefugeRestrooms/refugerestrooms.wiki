@@ -17,3 +17,4 @@ If the Refuge Restrooms app running in Docker gives you strange error messages, 
 - `docker system df` will show you all artifacts/stuff you have on your system from your use of docker, grouped by type, and in terms of how much disk space they are using.
 - `docker system prune` will remove most types of data, so long as they are not currently up and running or in use.
   - `docker system prune --volumes` will also remove temporary overlay "volumes," including the db/database/postgresql volume that spins up when you run `docker-compose up` for this project... As long as the db has been properly shut down first with `docker-compose down`.
+  - For more information about pruning old artifacts from Docker usage over time, see: https://docs.docker.com/config/pruning/
