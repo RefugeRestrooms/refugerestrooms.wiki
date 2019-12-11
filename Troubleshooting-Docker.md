@@ -9,7 +9,7 @@ If the Refuge Restrooms app running in Docker gives you strange error messages, 
 
 - `docker images` will list images you have downloaded (`ruby`, `postgresql`) and built `refugerestrooms_web`).
   - `docker rmi [image-name-here]` or `docker rmi [image-hexadecimal-id-here]` will delete that image. 
-    - (`docker rmi` might fail if the image is currently running. If so, open a new terminal (or "docker quickstart terminal" if using Docker Toolbox), navigate to the `refugerestrooms` project folder on your mac, and run `docker-compose down` to shut down the refugerestrooms images.)
+    - (`docker rmi` might fail if the image is currently running. If so, open a new terminal (or "docker quickstart terminal" if using Docker Toolbox), navigate to the `refugerestrooms` project folder on your computer, and run `docker-compose down` to shut down the refugerestrooms images.)
   - You can list multiple images for deletion in one command if you like: `docker rmi [image-1] [image-2] [image-3]` and so on.
 
 # More-advanced stuff:
