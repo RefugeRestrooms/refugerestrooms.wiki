@@ -1,7 +1,7 @@
 Here are some useful terms to know, in order to understand and discuss Docker clearly and accurately.
 
 - [Dockerfile](https://docs.docker.com/glossary/#dockerfile)
-  - A set of instructions or commands, written in a text document with a specific [format](https://docs.docker.com/engine/reference/builder/). Docker will read each command or instruction from the Dockerfile in order, creating a _layer_ for each given command or instruction. As mentioned above, each _layer_ contains the results of running the command, or following the instruction, from the Dockerfile. The result of running all the commands or instructions from a Dockerfile is an _image_.
+  - A set of instructions or commands, written in a text document with a specific [format](https://docs.docker.com/engine/reference/builder/). Docker will read each command or instruction from the Dockerfile in order, creating a _layer_ for each given command or instruction. As mentioned below, each _layer_ contains the results of running the command, or following the instruction, from the Dockerfile. The result of running all the commands or instructions from a Dockerfile is an _image_.
 - [Layer](https://docs.docker.com/glossary/#layer)
   - Layers are the result of instructions or commands from the Dockerfile. Each layer includes a set of changes laid over the filesystem snapshot from an existing layer or image. (The base layer, from the first instruction or command in the first Dockerfile, creates an initial filesystem snapshot. Other layers can be based on top of this base layer.)
 - [Image](https://docs.docker.com/glossary/#image)
