@@ -1,13 +1,13 @@
 Here are some useful terms to know, in order to understand and discuss Docker clearly and accurately.
 
-- [Image](https://docs.docker.com/glossary/#image)
-  - An "immutable" (non-changeable) snapshot of a filesystem, made up of layers. An image is "tagged" (given a name and hexadecimal ID number) after all the commands and instructions in a _Dockerfile_ are complete.
+- [Dockerfile](https://docs.docker.com/glossary/#dockerfile)
+  - A set of instructions or commands, written in a text document with a specific [format](https://docs.docker.com/engine/reference/builder/). Docker will read each command or instruction from the Dockerfile in order, creating a _layer_ for each given command or instruction. As mentioned above, each _layer_ contains the results of running the command, or following the instruction, from the Dockerfile. The result of running all the commands or instructions from a Dockerfile is an _image_.
 - [Layer](https://docs.docker.com/glossary/#layer)
   - Layers are the result of instructions or commands from the Dockerfile. Each layer includes a set of changes laid over the filesystem snapshot from an existing layer or image. (The base layer, from the first instruction or command in the first Dockerfile, creates an initial filesystem snapshot. Other layers can be based on top of this base layer.)
-- [Dockerfile](https://docs.docker.com/glossary/#dockerfile)
-  - A set of instructions or commands in a text document, with a specific [format](https://docs.docker.com/engine/reference/builder/). Docker will read each command or instruction from the _Dockerfile_ in order, creating a _layer_ for each given command or instruction. As mentioned above, each _layer_ contains the results of running the command, or following the instruction, from the Dockerfile.
+- [Image](https://docs.docker.com/glossary/#image)
+  - An "immutable" (non-changeable) snapshot of a filesystem, made up of layers. An image is "tagged" (given a name and hexadecimal ID number) after all the commands and instructions in a _Dockerfile_ are complete.
 - [Container](https://docs.docker.com/glossary/#container)
-  - A running instance of docker, consisting of an _image_ and its associated environment variables and configurations.
+  - A running instance of Docker, consisting of an _image_ and its associated environment variables and configurations.
 - [Volume](https://docs.docker.com/glossary/#volume)
   - An area of managed files, separate from of the _layers_/_images_ system. This area of files is managed to some extent by Docker, and can be created by the `docker compose` program. Changes to files do not "stack" on top of past changes, and cannot be rewinded; changes to files simply overwrite the old files within the volume's file area.
     - (Notably for this project, Refuge Restrooms creates/stores its database within a volume when running from Docker. Refuge Restrooms only uses Docker during development and testing, not in final production; final production is run from a standard Heroku environment configured for Ruby and NodeJS.
