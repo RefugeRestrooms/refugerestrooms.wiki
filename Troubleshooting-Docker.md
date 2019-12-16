@@ -1,8 +1,35 @@
 # "An HTTP request took too long to complete."
 
-This is a common error to run into when running Docker compose. This error can be a bit misleading; It can happen due to a slow network or a slow hard-drive or CPU. The way we use Docker for Refuge Restrooms, most of the steps happen locally on your own computer. Only the base images (`ruby` and `postgresql`) are downloaded from a remote server. This error message actually occurs whenever `docker-compose up` takes more than the default time (usually 60 seconds) to make a certain amount of progress. It can be due to a slow/busy network connection _or_ a slow/busy hard drive or even a slow/busy CPU. (Starting the docker compose process causes a lot of reads and writes to the hard drive, and can time out on slow hard drives. Likewise, docker compose can use a large amount of CPU time.) The first solution to try here is to wait until your system is less busy, potentially close some other programs, and try again. If it times out again, you may want to try with a longer timeout value, like this: `COMPOSE_HTTP_TIMEOUT=360 docker-compose up`. (This gives 360 seconds, or in other words, six minutes. You can enter any amount of time you are comfortable waiting.)
+This is a common error to run into when running `docker-compose up`.
 
-Also, see this StackOverflow answer: https://stackoverflow.com/questions/36488209/how-to-override-the-default-value-of-compose-http-timeout-with-docker-compose-co
+<details>
+<summary>Sample error text (click to expand, or give keyboard focus and press "Enter" to expand):</summary>
+
+```dyalog
+$ sudo docker-compose up
+Creating network "refugerestrooms_default" with the default driver
+Creating refugerestrooms_db_1 ... done
+Creating refugerestrooms_web_1 ... 
+
+ERROR: for refugerestrooms_web_1  UnixHTTPConnectionPool(host='localhost', port=None): Read timed out. (read timeout=60)
+
+ERROR: for web  UnixHTTPConnectionPool(host='localhost', port=None): Read timed out. (read timeout=60)
+ERROR: An HTTP request took too long to complete. Retry with --verbose to obtain debug information.
+If you encounter this issue regularly because of slow network conditions, consider setting COMPOSE_HTTP_TIMEOUT to a higher value (current value: 60).
+```
+</details>
+
+This error message actually occurs whenever `docker-compose up` takes more than the default time limit (usually 60 seconds) to make a certain amount of progress. It can be due to a slow/busy hard drive and/or a slow/busy CPU. (Starting the docker compose process causes a lot of reads and writes to the hard drive, and can time out on slow hard drives. Likewise, docker compose can use a large amount of CPU time.) 
+
+<details>
+<summary>Technical explanation (click to expand, or give keyboard focus and press "Enter" to expand.)</summary>
+
+(This error message can be a bit misleading. It will usually happen due to a slow hard-drive or a slow CPU, not due to a slow network connection. This error message will usually occur _after_ our `refugerestrooms_web` Docker [image](https://docs.docker.com/glossary/#image) is finished building. This error usually occurs when trying to spin up a running [container](https://docs.docker.com/glossary/#container) based on the already-built `refugerestrooms_web` [image](https://docs.docker.com/glossary/#image). The way we use Docker compose, there is no reason for compose to actually use the network to communicate beyond your own local machine during this step. Docker is only technically communicating across a local network bridge that connects your host machine's terminal to the docker container, a sort of virtual network located only on your computer. These local network communications should be almost instantaneous. Therefore, this error usually means your computer's hard drive or CPU are busy, not your network connection.)
+</details>
+
+The first solution to try here is to **wait until your system is less busy**, potentially close some other programs, **and try again**. If `docker-compose up` times out again, **you may want to try with a longer timeout value, like this**: `COMPOSE_HTTP_TIMEOUT=360 docker-compose up`. (This gives 360 seconds, or in other words, six minutes. You can enter any amount of time you are comfortable waiting.)
+
+Relatedly, see this StackOverflow question: https://stackoverflow.com/questions/36488209/how-to-override-the-default-value-of-compose-http-timeout-with-docker-compose-co
 
 # General-purpose troubleshooting (starting over from scratch)
 
