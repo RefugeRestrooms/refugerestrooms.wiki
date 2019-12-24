@@ -6,15 +6,15 @@
 https://help.github.com/articles/fork-a-repo/
 
 ### 2 Install Docker.
-- **Ubuntu**: https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce
-- **Debian**: https://docs.docker.com/install/linux/docker-ce/debian/#install-docker-ce
-- **Fedora**: https://docs.docker.com/install/linux/docker-ce/fedora/#install-docker-ce
+- **Ubuntu**: https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-engine---community
+- **Debian**: https://docs.docker.com/install/linux/docker-ce/debian/#install-docker-engine---community
+- **Fedora**: https://docs.docker.com/install/linux/docker-ce/fedora/#install-docker-engine---community
 - **Any Linux**: https://docs.docker.com/install/linux/docker-ce/binaries/#install-static-binaries
 
 ### 2a Install `docker-compose`
 https://docs.docker.com/compose/install/#install-compose
 
-(Navigate to the Linux tab on this page. Make sure to follow at least Steps 1 and 2 under the Linux tab. Step 1 downloads `docker-compose`. Step 2 makes it executable. Step 3 adds handy `bash` or `zsh` completion.)
+(Navigate to the Linux tab on this page. Make sure to follow at least Steps 1 and 2 under the Linux tab. Step 1 downloads `docker-compose`. Step 2 makes it executable. Step 3 adds handy [`bash` or `zsh` completion](https://docs.docker.com/compose/completion/).)
 
 ### 3 Build the Docker Container
 Build the container from any [terminal](https://github.com/RefugeRestrooms/refugerestrooms/wiki/What-is-a-Terminal-(or-%22Terminal-Emulator%22)%3F-How-do-I-run-text-based-commands-on-my-computer%3F) program with:
