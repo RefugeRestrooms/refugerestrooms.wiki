@@ -17,6 +17,19 @@ If that still doesn't solve the error, try uninstalling Docker completely from y
 
 (This error should only apply to Linux users running Docker CE.)
 
+# Can't find a suitable configuration file
+
+```
+$ docker-compose up
+ERROR: 
+        Can't find a suitable configuration file in this directory or any
+        parent. Are you in the right directory?
+
+        Supported filenames: docker-compose.yml, docker-compose.yaml
+```
+
+As the error message helpfully points out, Docker compose needs to be run from a directory (or "folder") where a docker compose configuration file is located. Navigate in the terminal to where you cloned the `refugerestrooms` project to. Typically in your home folder: `cd ~/refugerestrooms`. Then try running docker compose again from there.
+
 # "An HTTP request took too long to complete."
 
 This is a common error to run into when running `docker-compose up`.
