@@ -1,3 +1,22 @@
+# "Couldn't connect to Docker daemon . . ."
+
+```
+$ docker-compose up
+ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
+
+If it's at a non-standard location, specify the URL with the DOCKER_HOST environment variable.
+```
+
+This usually means you need to run docker with sudo: 
+- `sudo docker [subcommand] . . .` or
+- `sudo docker-compose [subcommand] . . .`
+
+If that doesn't solve the error, try restarting your computer. This gives the Docker daemon a chance to be started during your operating system's startup.
+
+If that still doesn't solve the error, try uninstalling Docker completely from your computer and re-installing based on the instructions in [CONTRIBUTING.md](https://github.com/RefugeRestrooms/refugerestrooms/blob/develop/CONTRIBUTING.md) or this wiki, e.g. [Docker CE on Linux](https://github.com/RefugeRestrooms/refugerestrooms/wiki/How-to-use-Docker-CE-on-Linux-with-Refuge-Restrooms).
+
+(This error should only apply to Linux users running Docker CE.)
+
 # "An HTTP request took too long to complete."
 
 This is a common error to run into when running `docker-compose up`.
