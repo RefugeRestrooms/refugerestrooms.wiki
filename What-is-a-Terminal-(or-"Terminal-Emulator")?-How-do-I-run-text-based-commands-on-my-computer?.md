@@ -12,7 +12,7 @@ It turns out typing commands like this is still really useful today, so this tec
 Open the Start menu, and type either "cmd" for a very basic terminal, type "Powershell" for a similar terminal that's a bit more advanced, or type "bash" for an even more-advanced terminal. (You probably have "Git Bash" installed if you have installed Git, otherwise you probably do not have bash on your Windows computer. Downloading [Git for Windows](https://gitforwindows.org/) is a good way to get bash on Windows.) Bash is a more Unix-style experience, even though Windows is not very similar to Unix "under the hood" and many things will work differently in Windows than in macOS or Linux. 
 
 ### On a Mac
-Open your App Launcher from the dock, or Spotlight (`Cmd + Space`) and type "Terminal". your terminal program is a powerful Unix-style shell running Bash.
+Open your App Launcher from the dock, or Spotlight (`Cmd + Space`) and type "Terminal". your terminal program is a powerful Unix-style shell running Bash (or Zsh, for new user accounts on macOS 10.15 Catalina and newer).
 
 ### On Linux
 Open your application menu or application launcher, and type or click on any program with "Console" "Terminal" or "Terminal Emulator" in the name. This will usually run a Bash shell, and just like on macOS, this will usually be a powerful, Unix-style shell.
