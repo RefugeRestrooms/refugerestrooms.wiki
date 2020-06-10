@@ -1,6 +1,6 @@
 # "Couldn't connect to Docker daemon . . ."
 
-```
+```console
 $ docker-compose up
 ERROR: Couldn't connect to Docker daemon at http+docker://localhost - is it running?
 
@@ -19,7 +19,7 @@ If that still doesn't solve the error, try uninstalling Docker completely from y
 
 # Can't find a suitable configuration file
 
-```
+```console
 $ docker-compose up
 ERROR: 
         Can't find a suitable configuration file in this directory or any
@@ -37,7 +37,7 @@ This is a common error to run into when running `docker-compose up`.
 <details>
 <summary>Sample error text (click to expand, or give keyboard focus and press "Enter" to expand):</summary>
 
-```dyalog
+```console
 $ sudo docker-compose up
 Creating network "refugerestrooms_default" with the default driver
 Creating refugerestrooms_db_1 ... done
@@ -62,6 +62,15 @@ This error message actually occurs whenever `docker-compose up` takes more than 
 The first solution to try here is to **wait until your system is less busy**, potentially close some other programs, **and try again**. If `docker-compose up` times out again, **you may want to try with a longer timeout value, like this**: `COMPOSE_HTTP_TIMEOUT=360 docker-compose up`. (This gives 360 seconds, or in other words, six minutes. You can enter any amount of time you are comfortable waiting.)
 
 Relatedly, see this StackOverflow question: https://stackoverflow.com/questions/36488209/how-to-override-the-default-value-of-compose-http-timeout-with-docker-compose-co
+
+# "Error: In file ./.env: environment variable name [...] may not contain whitespace."
+
+```console
+$ docker-compose up
+ERROR: In file ./.env: environment variable name 'export DEVISE_SECRET_KEY' may not contain whitespace.
+```
+
+This error happens with docker-compose 1.24.0 through 1.25.x. Make sure you are using `docker-compose` <= 1.23.0, or `docker-compose` >= 1.26.0. For more information, see: https://github.com/docker/compose/issues/6511
 
 # General-purpose troubleshooting (starting over from scratch)
 
