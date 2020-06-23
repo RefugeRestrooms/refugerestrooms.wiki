@@ -70,7 +70,7 @@ $ docker-compose up
 ERROR: In file ./.env: environment variable name 'export DEVISE_SECRET_KEY' may not contain whitespace.
 ```
 
-This error happens with docker-compose 1.24.0 through 1.25.x. Make sure you are using `docker-compose` <= 1.23.0, or `docker-compose` >= 1.26.0. For more information, see: https://github.com/docker/compose/issues/6511
+This error happens with docker-compose 1.24.0 through 1.25.x. Make sure you are using `docker-compose` <= 1.23.2, or `docker-compose` >= 1.26.0. For more information, see: https://github.com/docker/compose/issues/6511
 
 # General-purpose troubleshooting (starting over from scratch)
 
