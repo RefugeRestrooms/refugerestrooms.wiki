@@ -5,7 +5,7 @@ Each RSpec file contains one or more tests. Each test ensures a particular featu
 The output of an RSpec run will tell you exactly what features aren't working. The benefit is that tested code is unlikely to break unnoticed.
 
 The tests are run every time someone makes, or updates, a [Pull Request](https://help.github.com/articles/about-pull-requests/).
-##### Example: See our RSpec pass or fail status: [Pull Request #316, Fix-Heroku, March 27th 2017](https://travis-ci.org/RefugeRestrooms/refugerestrooms/builds/215380607#L1439)
+##### Example: See our RSpec pass or fail status: [Pull Request #316, Fix-Heroku, March 27th 2017](https://travis-ci.org/github/RefugeRestrooms/refugerestrooms/builds/215380607#L1439)
 
 ## RSpec Functions
 
