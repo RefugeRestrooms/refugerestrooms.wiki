@@ -54,3 +54,5 @@ BDD/TDD suggests we ought to begin with a test file, and grow out our app from t
 ## Further reading
 
 - Basic structure of RSpec test files: https://github.com/rspec/rspec-core#basic-structure
+- RSpec Rails basic how-to guide: https://github.com/rspec/rspec-rails#rspec-dsl-basics-or-how-do-i-write-a-spec
+- RSpec expectations documentation, focused on how to use "expectations" or "assertions": https://github.com/rspec/rspec-expectations#basic-usage
