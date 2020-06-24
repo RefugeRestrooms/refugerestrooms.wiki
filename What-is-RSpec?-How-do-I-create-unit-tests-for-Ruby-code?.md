@@ -50,3 +50,7 @@ Behavior Driven Development, aka Test Driven Development, is a philosophy of cod
 BDD/TDD suggests we ought to begin with a test file, and grow out our app from there. It's a radical idea. But, thankfully, we can still use their test-writing programs (in this case RSpec) the traditional way, which is writing the code first, tests later.
 
 - Official RSpec Documentation: http://rspec.info/
+
+## Further reading
+
+- Basic structure of RSpec test files: https://github.com/rspec/rspec-core#basic-structure
