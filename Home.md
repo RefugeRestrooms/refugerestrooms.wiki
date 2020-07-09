@@ -5,7 +5,7 @@ Great! Read the [Newcomer's Guide](https://github.com/RefugeRestrooms/refugerest
 
 ## Join Slack
 
-[Link](https://join.slack.com/t/refugelgbt/shared_invite/enQtMzExOTAyMTExMjM3LTk2ZDQzNGFmMzFlY2YyZGI1NTU1YzFhMGFlZTdlNzA2MDlkYTRjNWVkMTVkOTlhZjJmNGFkMzY3NjFhZjgyMzM)
+[Link](https://join.slack.com/t/refugelgbt/shared_invite/zt-3zaagpad-DvyfAPcepuRzFBJix1uYkg)
 
 ## Helpful Links
 
