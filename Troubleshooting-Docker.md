@@ -81,9 +81,8 @@ If the Refuge Restrooms app running in Docker gives you strange error messages, 
 
 ## Essential docker cleanup commands:
 
-- `docker-compose down` in the refugerestrooms project folder will shut down your existing Docker setup for this project/app. This frees up its associated image and volumes to be removed/deleted
-  - (be sure you want to delete your image, because it may take a while to rebuild! On the other hand, leave your docker setup up and running with `docker-compose up` if you want Docker to refuse to delete it!)
-- `docker images` will list images you have downloaded (`ruby`, `postgresql`) and built `refugerestrooms_web`).
+- `docker-compose down` in the refugerestrooms project folder will shut down your running Refuge Restrooms Docker containers, the network that connects them, and so on. This frees up the underlying images and volumes to be removed/deleted.
+- `docker images` will list images you have downloaded (`ruby`, `postgres`) and built `refugerestrooms_web`).
   - `docker rmi [image-name-here]` or `docker rmi [image-hexadecimal-id-here]` will delete that image. 
     - (`docker rmi` might fail if the image is currently running. If so, open a new terminal (or "docker quickstart terminal" if using Docker Toolbox), navigate to the `refugerestrooms` project folder, and run `docker-compose down` to shut down the refugerestrooms images.)
   - You can delete multiple images with one command if you like: `docker rmi [image-1] [image-2] [image-3]` and so on.
@@ -91,6 +90,6 @@ If the Refuge Restrooms app running in Docker gives you strange error messages, 
 ## More-advanced stuff:
 
 - `docker system df` will show you all artifacts/stuff you have on your system from your use of docker, grouped by type, and in terms of how much disk space they are using.
-- `docker system prune` will remove most types of data, so long as they are not currently up and running or in use.
-  - `docker system prune --volumes` will also remove temporary overlay "volumes," including the db/database/postgresql volume that spins up when you run `docker-compose up` for this project... As long as the db has been properly shut down first with `docker-compose down`.
+- `docker system prune` will remove most types of data, other than the latest named/tagged images (For example: `refugerestrooms_web`, `ruby` and `postgres`), and will only remove things if they are not currently up and running or in use.
+  - `docker system prune --volumes` will additionally remove temporary overlay "volumes," including the database (postgres) volume that spins up when you run `docker-compose up` for this project... As long as they are not currently in use.
   - For more information about pruning old artifacts from Docker usage over time, see: https://docs.docker.com/config/pruning/
