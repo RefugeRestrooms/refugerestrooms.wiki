@@ -72,6 +72,24 @@ ERROR: In file ./.env: environment variable name 'export DEVISE_SECRET_KEY' may 
 
 This error happens with docker-compose 1.24.0 through 1.25.x. Make sure you are using `docker-compose` <= 1.23.2, or `docker-compose` >= 1.26.0. For more information, see: https://github.com/docker/compose/issues/6511
 
+# "A server is already running . . ."
+
+```console
+$ docker-compose up
+# ...
+# ...
+# ...
+web_1  | A server is already running. Check /refugerestrooms/tmp/pids/server.pid.
+```
+
+This error happens when the Rails server isn't shut down gracefully.
+
+To solve this error, delete the `tmp/pids/server.pid` file in the `refugerestrooms` project folder. Deleting this file may require administrator privileges.
+
+(Example command to delete this file on macOS or Linux: `sudo rm tmp/pids/server.pid`.)
+
+To avoid this error, shut down your running Docker containers "gracefully," either with `docker-compose down` (recommended), or by pressing `Ctrl + C` _once_. (Pressing `Ctrl + C` _once_ waits for the server and databse to "gracefully shut down", but pressing `Ctrl + C` a second time forces an abrupt shutdown that may lead to the "A server is already running" error.)
+
 # General-purpose troubleshooting (starting over from scratch)
 
 If the Refuge Restrooms app running in Docker gives you strange error messages, and the errors have to do with technology that should be working -- and the errors seem unrelated to any changes you can recall making, you can try rebuilding the docker image with `docker-compose build`. (This resets the docker image to more of a "known-working" state, ruling out problems with the image, and narrowing down the troubleshooting process to only the changes you have made.)
