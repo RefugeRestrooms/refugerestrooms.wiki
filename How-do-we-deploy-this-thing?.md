@@ -24,7 +24,7 @@ When making a release, you should do the following:
 8. If the PR "cannot be merged automatically" into `master` (meaning there are merge conflicts), merge `master` branch into this PR's `release-x.y.z` branch with the "Update branch" button at the bottom of the Pull Request page.
    - (You may need to resolve merge conflicts manually on the command-line, or using some more-advanced tool than GitHub.com, if the button is grayed out/not working. More-advanced or more-complicated merge conflicts cause this.)
 9. Double-check that the site still is still working as intended on Heroku Staging (https://staging.refugerestrooms.org).
-  - (Optionally, to test that metging from `master` worked okay, push the PR branch to your own personal Heroku account for testing.)
+  - (Optionally, to test that merging from `master` worked okay, push the PR branch to your own personal Heroku account for testing.)
 10. Once verified, merge the pull request with the "Squash and merge" option.
     - `master` branch automatically deploys to Heroku. The update should be live soon at https://refugerestrooms.org.
     - There will be many unrelated commit showing as part of this PR, due to how we handle the `develop` and `master` branches at the moment. Please delete all of these from the commit message GitHub suggests, and only include commits that are actually new since the last release in the commit message.
