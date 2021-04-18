@@ -53,7 +53,7 @@ Example from [application.html.haml](https://github.com/RefugeRestrooms/refugere
     - if @mobile
       - # For iOS and Android clients redirecting to our pages for input of bathrooms, we will hide the header.
       %header
-= render 'layouts/header'
+        = render 'layouts/header'
 ```
 
 This checks whether the site visitor is on the Android or iOS Refuge app, and if the visitor is *not* using one of the apps, renders the header bar of the site. Not rendering the header makes the "Add a Restroom" page blend in more-seamlessly in the apps.
