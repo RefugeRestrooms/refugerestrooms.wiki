@@ -48,6 +48,15 @@ For example, this is a translation for the key "hello", from English to Spanish:
 
 - `hello: "Hello!"` --> `hello: "¡Hola!"`
 
+### Quote marks (`'` and `"`) in the translation files
+
+- Quotation marks around text aren't necessary most of the time.
+- If you use an apostrophe `'`, be careful as it is treated as a single quote mark.
+  - Apostrophes `'` can be "escaped" with a backslash `\`, like this: `That\'s really cool, isn\'t it?`
+- Quote marks inside other quote marks can be written like this: `"outer, 'inner'"` or like this: `'outer, "inner"'`
+
+For full documentation of how to use quote marks in YAML, see this page: https://www.yaml.info/learn/quote.html
+ 
 ## What's Next?
 
 Usually, when the translations for a given language are all submitted, we try to get in contact with a second native speaker of the given language, who can then review and make any suggestions or corrections. Once that review is done (and everybody agrees on the translations being correct) then we can accept/merge the translation.
