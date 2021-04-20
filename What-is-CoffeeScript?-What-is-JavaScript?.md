@@ -10,7 +10,9 @@ JavaScript makes web pages much more useful and interactive than HTML and CSS al
 
 For more information about JavaScript, here's a guide: [JavaScript_basics](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics)
 
-Refuge Restrooms uses lots of plain JavaScript files, as well as a few CoffeeScript files. 
+Refuge Restrooms uses several JavaScript files. All of them are located here:
+
+[refugerestrooms/app/javascript/packs](https://github.com/RefugeRestrooms/refugerestrooms/tree/develop/app/javascript/packs)
 
 ## What is CoffeeScript? (Doing Things CoffeeScript Style)
 
@@ -24,6 +26,4 @@ For examples of CoffeeScript code, see:
 and
 - http://coffeescript.org/#overview
 
-All of Refuge Restrooms' CoffeeScript files are located here:
-
-[refugerestrooms/app/assets/javascripts](https://github.com/RefugeRestrooms/refugerestrooms/tree/develop/app/assets/javascripts)
+Refuge Restrooms uses lots of plain JavaScript files, and it used to have a few CoffeeScript files as well, though those have since been converted to use plain JavaScript. 
