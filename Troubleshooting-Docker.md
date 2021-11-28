@@ -90,6 +90,20 @@ To solve this error, delete the `tmp/pids/server.pid` file in the `refugerestroo
 
 To avoid this error, shut down your running Docker containers "gracefully," either with `docker-compose down` (recommended), or by pressing `Ctrl + C` _once_. (Pressing `Ctrl + C` _once_ waits for the server and databse to "gracefully shut down", but pressing `Ctrl + C` a second time forces an abrupt shutdown that may lead to the "A server is already running" error.)
 
+# "LoadError: lib[something].so.[number]: cannot open shared object file: No such file or directory - /usr/local/bundle/gems/[gem name]-[gem version]/lib/[soname].so" . . . "Caused by:" . . . "LoadError: cannot load such file -- [Ruby Major.minor]/[soname]" . . . "Caused by:" . . . "Bootsnap::LoadPathCache::FallbackScan:"
+
+This error happens when you have old cached gems, which have native extensions that were built against an older Ruby version, but the Ruby version in the Dockerfile has been updated since the gems were built. In this situation, the old gems are unloadable, causing an error when starting the container/web app with `docker-compose up`.
+
+The solution is to delete the old, cached gems. First, shut down the container if it is still running -- for example, by pressing `Ctrl + C` in the terminal where the Docker container is running. Or opening a new terminal in the refugerestrooms project directory, and running `docker-compose down`. Or shutting down the running container via the GUI in Docker Desktop for Windows or Mac.
+
+Then do:
+
+```console
+$ docker volume rm refugerestrooms_bundle
+```
+
+This deletes the cached gems, and allows them to be reinstalled/rebuilt when you next run `docker-compose up`.
+
 # General-purpose troubleshooting (starting over from scratch)
 
 If the Refuge Restrooms app running in Docker gives you strange error messages, and the errors have to do with technology that should be working -- and the errors seem unrelated to any changes you can recall making, you can try rebuilding the docker image with `docker-compose build`. (This resets the docker image to more of a "known-working" state, ruling out problems with the image, and narrowing down the troubleshooting process to only the changes you have made.)
